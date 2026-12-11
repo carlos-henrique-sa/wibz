@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Wibz">
+  <rect width="64" height="64" rx="14" fill="#09090B"/>
+  <rect x="10.5" y="10.5" width="43" height="43" rx="11" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-opacity="0.32"/>
+  <path d="M19 23.5 25.3 41l6.7-12.4L38.7 41 45 23.5" fill="none" stroke="#34D399" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
