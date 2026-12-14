@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wibz.dev/sitemap.xml
+Sitemap: https://wibz.com.br/sitemap.xml
