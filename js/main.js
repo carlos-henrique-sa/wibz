@@ -16,7 +16,7 @@
   const CONTACT = {
     whatsapp: "5548999999999",
     whatsappDisplay: "+55 48 99999-9999",
-    email: "contato@wibz.dev"
+    email: "contato@wibz.com.br"
   };
 
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
