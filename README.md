@@ -61,7 +61,6 @@ O formulário não usa backend. Ao enviar, ele monta a mensagem e abre o WhatsAp
 
 - Atualize `canonical`, `og:url`, `og:image` e `twitter:image` em `index.html` com o domínio real.
 - Atualize também `robots.txt` e `sitemap.xml`.
-- Atualize os links de GitHub, X/Twitter e LinkedIn no footer.
 - Se quiser outra imagem de compartilhamento, edite `img/og.svg` e gere novamente `img/og.png` em 1200×630.
 
 ### Projetos
