@@ -47,8 +47,8 @@ Todos os links de WhatsApp e e-mail são preenchidos a partir de `CONTACT`, no t
 
 ```js
 const CONTACT = {
-  whatsapp: "5548999999999",
-  whatsappDisplay: "+55 48 99999-9999",
+  whatsapp: "5548988353568",
+  whatsappDisplay: "+55 48 98835-3568",
   email: "contato@wibz.com.br"
 };
 ```
